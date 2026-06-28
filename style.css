@@ -1,0 +1,117 @@
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: #2c3e50;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.game-container {
+    background-color: #34495e;
+    border-radius: 16px;
+    padding: 15px;
+    width: 100%;
+    max-width: 420px;
+    box-sizing: border-box;
+    text-align: center;
+    position: relative;
+}
+
+header h1 {
+    color: #ecf0f1;
+    font-size: 1.3rem;
+    margin: 0 0 10px 0;
+}
+
+#scoreboard {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.score-box {
+    background-color: #1abc9c;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+canvas {
+    background-color: #2ecc71; /* أرضية خضراء كرتونية */
+    border: 4px solid #27ae60;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+/* تصميم أزرار التحكم باللمس للهواتف */
+#touch-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.horizontal-ctrls {
+    display: flex;
+    justify-content: space-between;
+    width: 160px;
+    margin: 5px 0;
+}
+
+.ctrl-btn {
+    background-color: #e67e22;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    box-shadow: 0 4px #d35400;
+    cursor: pointer;
+}
+
+.ctrl-btn:active {
+    background-color: #d35400;
+    transform: translateY(2px);
+    box-shadow: 0 2px #d35400;
+}
+
+/* شاشة النتيجة المتراكبة */
+#overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    z-index: 10;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.btn {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+}

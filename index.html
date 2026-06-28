@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-select=none">
+    <title>مطاردة الاستغماية الكرتونية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>🎮 مطاردة الاستغماية الذكية</h1>
+            <div id="scoreboard">
+                <div class="score-box">⏱️ الوقت المتبقي: <span id="timer">60</span> ثانية</div>
+                <div class="score-box">👤 الأحرار: <span id="free-count">3</span></div>
+            </div>
+        </header>
+
+        <!-- ساحة اللعب التفاعلية -->
+        <canvas id="gameCanvas" width="400" height="500"></canvas>
+
+        <!-- أزرار التحكم باللمس أسفل الشاشة لسهولة الاستخدام على الهواتف -->
+        <div id="touch-controls">
+            <button class="ctrl-btn" id="ctrl-up">🔼</button>
+            <div class="horizontal-ctrls">
+                <button class="ctrl-btn" id="ctrl-left">◀️</button>
+                <button class="ctrl-btn" id="ctrl-right">▶️</button>
+            </div>
+            <button class="ctrl-btn" id="ctrl-down">🔽</button>
+        </div>
+
+        <!-- رسائل الفوز والخسارة -->
+        <div id="overlay" class="hidden">
+            <h2 id="result-message"></h2>
+            <button id="btn-restart" class="btn">إعادة اللعب 🔄</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
